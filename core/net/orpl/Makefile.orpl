@@ -1,9 +1,0 @@
-# Makefile fragment for the ORPL module.
-# Usage: add to project Makefile:
-#   MODULES += core/net/orpl
-
-ORPL_SOURCEFILES = orpl.c orpl-dag.c orpl-icmp6.c orpl-timers.c \
-                   orpl-ext-header.c orpl-of-edc.c \
-                   orpl-routing-set.c orpl-anycast.c
-
-SOURCEFILES += $(ORPL_SOURCEFILES)

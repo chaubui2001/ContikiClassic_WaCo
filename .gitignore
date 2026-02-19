@@ -1,0 +1,38 @@
+# Build artifacts
+
+build*/
+*.class
+*.jar
+*.cooja
+*.csc.backup
+
+# Simulation and measurement outputs
+*.time
+*_summary.csv
+*_network_avg.csv
+*_per_node_avg.csv
+*_per_node_energy_avg.csv
+*.pcap
+
+# Generated logs
+*.log
+*.tmp
+
+# Virtual environments
+.venv/
+
+# IDE / OS clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Simulation log text
+examples/**/sim/**/*.txt
+# Simulation run directories
+examples/**/sim/**/out/
